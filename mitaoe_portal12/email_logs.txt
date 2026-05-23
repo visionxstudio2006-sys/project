@@ -1,0 +1,15 @@
+
+
+=== EMAIL LOG ===
+Date: 2026-05-21 08:41:15
+To: 
+Subject: Verify Your Email - MITAOE Student Information Portal
+From: MITAOE Portal
+Body Preview: 
+    
+    
+    
+        
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        ...
